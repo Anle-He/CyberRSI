@@ -1,0 +1,14 @@
+# Python environments and caches
+.venv/
+.uv-cache/
+.uv-python/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+/examples/
